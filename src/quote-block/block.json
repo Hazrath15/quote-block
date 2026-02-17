@@ -1,0 +1,238 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "create-block/quote-block",
+	"version": "1.0.0",
+	"title": "Quote Block",
+	"category": "widgets",
+	"icon": "smiley",
+	"description": "A modern and flexible Quote Block for Gutenberg.",
+	"example": {},
+	"supports": {
+		"html": false,
+		"align": [
+			"left",
+			"right",
+			"full"
+		]
+	},
+	"attributes": {
+		"layoutStyle": {
+			"type": "string",
+			"default": "default"
+		},
+		"quote": {
+			"type": "string",
+			"default": "The man who comes back through the door in the wall will never be quite the same as the man who went out."
+		},
+		"cite": {
+			"type": "string",
+			"default": "Aldous Huxley"
+		},
+		"iconSource": {
+			"type": "string",
+			"default": "svg"
+		},
+		"remixIcon": {
+			"type": "string",
+			"default": "ri-double-quotes-l"
+		},
+		"svgIcon": {
+			"type": "string",
+			"default": ""
+		},
+		"sectionPadding": {
+			"type": "object",
+			"default": {
+				"desktop": {
+					"top": "0",
+					"right": "0",
+					"bottom": "0",
+					"left": "0",
+					"unit": "px",
+					"isLinked": true
+				},
+				"tablet": {
+					"top": "70",
+					"right": "0",
+					"bottom": "70",
+					"left": "0",
+					"unit": "px",
+					"isLinked": true
+				},
+				"mobile": {
+					"top": "50",
+					"right": "0",
+					"bottom": "50",
+					"left": "0",
+					"unit": "px",
+					"isLinked": true
+				}
+			}
+		},
+		"sectionMargin": {
+			"type": "object",
+			"default": {
+				"desktop": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0,
+					"unit": "px",
+					"isLinked": true
+				},
+				"tablet": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0,
+					"unit": "px",
+					"isLinked": true
+				},
+				"mobile": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0,
+					"unit": "px",
+					"isLinked": true
+				}
+			}
+		},
+		"quoteTypography": {
+			"type": "object",
+			"default": {
+				"desktop": {
+					"fontFamily": "sans-serif",
+					"fontSize": "32px",
+					"fontWeight": "400",
+					"lineHeight": "1.2",
+					"textTransform": "none"
+				},
+				"tablet": {
+					"fontFamily": "sans-serif",
+					"fontSize": "28px",
+					"fontWeight": "400",
+					"lineHeight": "1.2",
+					"textTransform": "none"
+				},
+				"mobile": {
+					"fontFamily": "sans-serif",
+					"fontSize": "26px",
+					"fontWeight": "400",
+					"lineHeight": "1.2",
+					"textTransform": "none"
+				}
+			}
+		},
+		"quoteColor": {
+			"type": "string",
+			"default": "#626262"
+		},
+		"citeTypography": {
+			"type": "object",
+			"default": {
+				"desktop": {
+					"fontFamily": "sans-serif",
+					"fontSize": "18px",
+					"fontWeight": "400",
+					"lineHeight": "1.2",
+					"textTransform": "none"
+				},
+				"tablet": {
+					"fontFamily": "sans-serif",
+					"fontSize": "18px",
+					"fontWeight": "400",
+					"lineHeight": "1.2",
+					"textTransform": "none"
+				},
+				"mobile": {
+					"fontFamily": "sans-serif",
+					"fontSize": "18px",
+					"fontWeight": "400",
+					"lineHeight": "1.2",
+					"textTransform": "none"
+				}
+			}
+		},
+		"citeColor": {
+			"type": "string",
+			"default": "#626262"
+		},
+		"bgType": {
+			"type": "string",
+			"default": "gradient"
+		},
+		"bgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"bgGradient1": {
+			"type": "string",
+			"default": ""
+		},
+		"bgGradient2": {
+			"type": "string",
+			"default": ""
+		},
+		"bgGradientAngle": {
+			"type": "number",
+			"default": 90
+		},
+		"quoteMargin": {
+			"type": "object",
+			"default": {
+				"desktop": {
+					"top": 0,
+					"right": 0,
+					"bottom": 10,
+					"left": 0,
+					"unit": "px",
+					"isLinked": false
+				},
+				"tablet": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0,
+					"unit": "px",
+					"isLinked": true
+				},
+				"mobile": {
+					"top": 0,
+					"right": 0,
+					"bottom": 0,
+					"left": 0,
+					"unit": "px",
+					"isLinked": true
+				}
+			}
+		},
+		"iconOffsetX": {
+			"type": "number",
+			"default": -25
+		},
+		"iconOffsetY": {
+			"type": "number",
+			"default": -10
+		},
+		"iconSize": {
+			"type": "number",
+			"default": 40
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"textdomain": "quote-block",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-view.css",
+	"render": "file:./render.php",
+	"viewScript": [
+		"file:./view.js",
+		"react",
+		"react-dom"
+	]
+}
